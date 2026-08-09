@@ -7,6 +7,8 @@
 > 为什么做这个项目？
 > 市面上的代码生成器（MyBatis Generator、jeecg 等）只生成"能跑的代码"，不生成"符合企业规范的代码"。kk-codegen 把生产环境的建表规范、审计字段、逻辑删除、三层分层全部内置为默认行为——生成即合规。
 
+**仓库**：[github.com/Reachil/kk-codegen](https://github.com/Reachil/kk-codegen) | 开源协议 MIT
+
 ## ✨ 特性
 
 - 🔌 **多方言逆向**：连接数据库读取表结构，自动识别 PostgreSQL / Oracle / MySQL

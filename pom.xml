@@ -11,7 +11,7 @@
 
     <name>kk-codegen</name>
     <description>Enterprise Spring Boot code generator with built-in production database conventions</description>
-    <url>https://github.com/kanghr/kk-codegen</url>
+    <url>https://github.com/Reachil/kk-codegen</url>
 
     <licenses>
         <license>
@@ -23,7 +23,7 @@
 
     <developers>
         <developer>
-            <id>kanghr</id>
+            <id>Reachil</id>
             <name>kk</name>
         </developer>
     </developers>
